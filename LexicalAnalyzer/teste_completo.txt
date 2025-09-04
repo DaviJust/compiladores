@@ -1,0 +1,33 @@
+inicio
+    -- Declarações de variáveis
+    int x;
+    float valor;
+    string nome;
+    
+    -- Comandos básicos
+    x = 10 + 5 * 2;
+    valor = 3.14;
+    nome = "Olá Mundo\n";
+    
+    -- Entrada e saída
+    read(entrada);
+    print(valor);
+    
+    -- Estruturas de controle
+    if (x > 5) {
+        print("x é maior que 5");
+    } else {
+        print("x é menor ou igual a 5");
+    }
+    
+    -- Loop while
+    while (x > 0) {
+        x = x - 1;
+        print(x);
+    }
+    
+    --[[ Este é um comentário
+         longo que pode ocupar
+         várias linhas ]]--
+    
+fim
